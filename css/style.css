@@ -1,0 +1,63 @@
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: url(images/allgau-10053540_1280.jpg);
+    background-size: cover;
+}
+
+.layout{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.right{
+    background: url(/images/rhinoceros-10074916_1280.jpg)center;
+    background-size: cover;
+    padding: 93px;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+    
+}
+
+.left{
+    background: orange;
+    background-size: 450px;
+    padding: 40px;
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.left input{
+    width: 80%;
+    padding: 5px;
+    margin: 4px;
+}
+
+#btn{
+    width: 40%;
+    padding: 6px;
+    background: beige;
+    border: none;
+}
+
+#btn1{
+    width: 60%;
+    padding: 6px;
+    background: blue;
+    color: white;
+    border: none;
+}
+
